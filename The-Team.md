@@ -5,10 +5,10 @@
   - Python/Jupyter Notebooks
   - Land surface processes
 
-## Member
-  - Skill
-  - Skill
-  - Skill
+## Kevin Donkers - Met Office Data Scientist and PhD Student
+  - Python/Jupyter Notebooks
+  - Gridded data (weather and climate)
+  - Data pipelines
 
 ## Member
   - Skill
