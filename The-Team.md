@@ -15,6 +15,12 @@
   - EO gridded / reanalysis data (+ coupled model output)
   - Python/Jupyter Notebooks
 
+## Suzie Robinson -  PhD Student University of Leeds
+  - Marine geochemistry and climate modelling
+  - Gridded data (climate)
+  - Python/Jupyter Notebooks
+  - QGIS 
+
 ## Member
   - Skill
   - Skill
