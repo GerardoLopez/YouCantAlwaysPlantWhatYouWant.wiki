@@ -10,10 +10,10 @@
   - Gridded data (weather and climate)
   - Data pipelines
 
-## Member
-  - Skill
-  - Skill
-  - Skill
+## Phoebe Hudson - SENSE Earth Observation PhD Student
+  - Oceanography 
+  - EO gridded / reanalysis data (+ coupled model output)
+  - Python/Jupyter Notebooks
 
 ## Member
   - Skill
