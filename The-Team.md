@@ -27,5 +27,7 @@
   - Model emulation
   - Cryospheric processes
 
-
+## Lara Spearman - Data scientist, Department for Environment, Food and Rural Affairs
+  - Geospatial visualisations
+  - Systems thinking and systems dynamics 
 
